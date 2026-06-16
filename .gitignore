@@ -1,0 +1,19 @@
+.idea/
+# Binaries
+main
+*.exe
+*.out
+
+# Build folders
+bin/
+dist/
+
+# OS files
+.DS_Store
+
+# IDEs
+.idea/
+.vscode/
+
+# Go test cache (optional)
+*.test
